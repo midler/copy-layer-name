@@ -6,6 +6,7 @@ This is a Figma plugin designed to help you quickly copy layer names directly. I
 
 - **Single Layer Copy**: Easily copy the name of a single selected layer with one click
 - **Multiple Layer Support**: When multiple layers are selected, the plugin displays all names and allows copying them as a comma-separated list
+- **Layer Path & Tree View**: See where the selected layer sits in the layer hierarchy and copy its full path as an indented tree
 - **History Feature**: Access and reuse previously copied layer names without having to reselect layers
 - **Clear Selection**: Clear your current selection directly from the plugin interface
 - **Visual Feedback**: The plugin provides clear visual feedback when names are copied
